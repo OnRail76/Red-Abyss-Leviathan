@@ -1,0 +1,4 @@
+stage 1 boot and title AY OK (9527 writes)
+stage 1 exact background checkpoints 23, capsules observed 6, anchors visited 7
+stage 1 traversed 2303 updates and boss defeated
+ROM BREAK trap returns to controlled error path OK

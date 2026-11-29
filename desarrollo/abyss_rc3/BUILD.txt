@@ -1,0 +1,228 @@
+[
+  {
+    "phase": 1,
+    "map_width": 2560,
+    "scroll_pixels": 2304,
+    "anchors": [
+      [
+        331,
+        94,
+        0
+      ],
+      [
+        624,
+        28,
+        0
+      ],
+      [
+        913,
+        59,
+        0
+      ],
+      [
+        1286,
+        19,
+        0
+      ],
+      [
+        1585,
+        30,
+        1
+      ],
+      [
+        1951,
+        104,
+        0
+      ],
+      [
+        2288,
+        45,
+        1
+      ]
+    ],
+    "capsule_x": [
+      256,
+      768,
+      1280,
+      1792
+    ],
+    "banks": [
+      {
+        "bank": 0,
+        "map_bytes": 6520,
+        "protected_tail_from": "0xef00"
+      },
+      {
+        "bank": 1,
+        "map_bytes": 6009,
+        "protected_tail_from": "0xee00"
+      },
+      {
+        "bank": 3,
+        "map_bytes": 7398,
+        "protected_tail_from": "0xf200"
+      },
+      {
+        "bank": 4,
+        "map_bytes": 7286,
+        "protected_tail_from": "0xf300"
+      },
+      {
+        "bank": 6,
+        "map_bytes": 8929,
+        "protected_tail_from": "0xfd00"
+      }
+    ]
+  },
+  {
+    "phase": 2,
+    "map_width": 2560,
+    "scroll_pixels": 2304,
+    "anchors": [
+      [
+        292,
+        90,
+        0
+      ],
+      [
+        603,
+        30,
+        1
+      ],
+      [
+        910,
+        90,
+        0
+      ],
+      [
+        1199,
+        28,
+        1
+      ],
+      [
+        1497,
+        92,
+        0
+      ],
+      [
+        1940,
+        29,
+        1
+      ],
+      [
+        2242,
+        86,
+        0
+      ]
+    ],
+    "capsule_x": [
+      256,
+      768,
+      1280,
+      1792
+    ],
+    "banks": [
+      {
+        "bank": 0,
+        "map_bytes": 6323,
+        "protected_tail_from": "0xef00"
+      },
+      {
+        "bank": 1,
+        "map_bytes": 5839,
+        "protected_tail_from": "0xee00"
+      },
+      {
+        "bank": 3,
+        "map_bytes": 6176,
+        "protected_tail_from": "0xf200"
+      },
+      {
+        "bank": 4,
+        "map_bytes": 6083,
+        "protected_tail_from": "0xf300"
+      },
+      {
+        "bank": 6,
+        "map_bytes": 6402,
+        "protected_tail_from": "0xfd00"
+      }
+    ]
+  },
+  {
+    "phase": 3,
+    "map_width": 2560,
+    "scroll_pixels": 2304,
+    "anchors": [
+      [
+        325,
+        112,
+        0
+      ],
+      [
+        663,
+        35,
+        1
+      ],
+      [
+        904,
+        107,
+        0
+      ],
+      [
+        1167,
+        23,
+        1
+      ],
+      [
+        1506,
+        106,
+        0
+      ],
+      [
+        1913,
+        33,
+        1
+      ],
+      [
+        2209,
+        117,
+        0
+      ]
+    ],
+    "capsule_x": [
+      256,
+      768,
+      1280,
+      1792
+    ],
+    "banks": [
+      {
+        "bank": 0,
+        "map_bytes": 6171,
+        "protected_tail_from": "0xef00"
+      },
+      {
+        "bank": 1,
+        "map_bytes": 6391,
+        "protected_tail_from": "0xee00"
+      },
+      {
+        "bank": 3,
+        "map_bytes": 6058,
+        "protected_tail_from": "0xe900"
+      },
+      {
+        "bank": 4,
+        "map_bytes": 5227,
+        "protected_tail_from": "0xf300"
+      },
+      {
+        "bank": 6,
+        "map_bytes": 5592,
+        "protected_tail_from": "0xe800"
+      }
+    ]
+  }
+]
+TAP 361454 bytes, blocks 32 final SCR unchanged

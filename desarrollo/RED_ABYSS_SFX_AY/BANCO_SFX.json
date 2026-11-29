@@ -1,0 +1,122 @@
+[
+  {
+    "id": "01",
+    "name": "Disparo_propio",
+    "mode": "T",
+    "priority": 3,
+    "offset": 0,
+    "bytes": 17,
+    "ticks": 4,
+    "ms": 80
+  },
+  {
+    "id": "02",
+    "name": "Disparo_enemigo",
+    "mode": "T",
+    "priority": 2,
+    "offset": 17,
+    "bytes": 17,
+    "ticks": 4,
+    "ms": 80
+  },
+  {
+    "id": "03",
+    "name": "Impacto",
+    "mode": "TN",
+    "priority": 4,
+    "offset": 34,
+    "bytes": 13,
+    "ticks": 3,
+    "ms": 60
+  },
+  {
+    "id": "04",
+    "name": "Explosion",
+    "mode": "TN",
+    "priority": 5,
+    "offset": 47,
+    "bytes": 49,
+    "ticks": 12,
+    "ms": 240
+  },
+  {
+    "id": "05",
+    "name": "Muerte",
+    "mode": "TN",
+    "priority": 8,
+    "offset": 96,
+    "bytes": 97,
+    "ticks": 24,
+    "ms": 480
+  },
+  {
+    "id": "06",
+    "name": "Capsula_V",
+    "mode": "T",
+    "priority": 6,
+    "offset": 193,
+    "bytes": 41,
+    "ticks": 10,
+    "ms": 200
+  },
+  {
+    "id": "07",
+    "name": "Vector_laser",
+    "mode": "T",
+    "priority": 5,
+    "offset": 234,
+    "bytes": 33,
+    "ticks": 8,
+    "ms": 160
+  },
+  {
+    "id": "08",
+    "name": "Rayo_abisal",
+    "mode": "TN",
+    "priority": 6,
+    "offset": 267,
+    "bytes": 29,
+    "ticks": 7,
+    "ms": 140
+  },
+  {
+    "id": "09",
+    "name": "Alarma_jefe",
+    "mode": "T",
+    "priority": 7,
+    "offset": 296,
+    "bytes": 113,
+    "ticks": 28,
+    "ms": 560
+  },
+  {
+    "id": "10",
+    "name": "Explosion_jefe",
+    "mode": "TN",
+    "priority": 9,
+    "offset": 409,
+    "bytes": 129,
+    "ticks": 32,
+    "ms": 640
+  },
+  {
+    "id": "11",
+    "name": "Victoria",
+    "mode": "T",
+    "priority": 9,
+    "offset": 538,
+    "bytes": 161,
+    "ticks": 40,
+    "ms": 800
+  },
+  {
+    "id": "12",
+    "name": "Game_over",
+    "mode": "T",
+    "priority": 9,
+    "offset": 699,
+    "bytes": 113,
+    "ticks": 28,
+    "ms": 560
+  }
+]

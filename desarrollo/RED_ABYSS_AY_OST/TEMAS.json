@@ -1,0 +1,38 @@
+[
+  {
+    "tema": "01_Bajo_el_hielo",
+    "bpm": 108,
+    "ticks": 3556,
+    "seconds": 71.12,
+    "bytes_notas": 2048,
+    "bytes_streams": 11534,
+    "peak": 0.790374755859375
+  },
+  {
+    "tema": "02_Brecha_termica",
+    "bpm": 112,
+    "ticks": 3429,
+    "seconds": 68.58,
+    "bytes_notas": 2048,
+    "bytes_streams": 11730,
+    "peak": 0.74853515625
+  },
+  {
+    "tema": "03_Zona_crepuscular",
+    "bpm": 102,
+    "ticks": 3765,
+    "seconds": 75.3,
+    "bytes_notas": 2048,
+    "bytes_streams": 7250,
+    "peak": 0.5931396484375
+  },
+  {
+    "tema": "04_Danmaku",
+    "bpm": 144,
+    "ticks": 2667,
+    "seconds": 53.34,
+    "bytes_notas": 2048,
+    "bytes_streams": 12462,
+    "peak": 0.84405517578125
+  }
+]

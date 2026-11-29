@@ -1,0 +1,13 @@
+stage 1 boot and title AY OK (9527 writes)
+stage 1 exact background checkpoints 23, capsules observed 6, anchors visited 7
+stage 1 traversed 2303 updates and boss defeated
+stage 2 loads and state OK
+stage 2 exact background checkpoints 23, capsules observed 6, anchors visited 7
+stage 2 traversed 2303 updates and boss defeated
+stage 3 loads and state OK
+Heraldo warning terminator and margins OK
+Heraldo warning terminator and margins OK
+Heraldo warning terminator and margins OK
+stage 3 exact background checkpoints 23, capsules observed 6, anchors visited 7
+stage 3 traversed 2303 updates and boss defeated
+final screen OK

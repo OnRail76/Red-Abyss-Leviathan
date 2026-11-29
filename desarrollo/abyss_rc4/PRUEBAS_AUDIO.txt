@@ -1,0 +1,17 @@
+stage 1 01_Bajo_el_hielo 3556 score ticks + loop OK
+stage 1 04_Danmaku 2667 score ticks + loop OK
+laser NORMAL 500 ticks, wrap and expiry OK
+laser HARDCORE 750 ticks, wrap and expiry OK
+12 SFX, priority and music mute OK
+stage 2 02_Brecha_termica 3429 score ticks + loop OK
+stage 2 04_Danmaku 2667 score ticks + loop OK
+laser NORMAL 500 ticks, wrap and expiry OK
+laser HARDCORE 750 ticks, wrap and expiry OK
+12 SFX, priority and music mute OK
+stage 3 03_Zona_crepuscular 3765 score ticks + loop OK
+stage 3 04_Danmaku 2667 score ticks + loop OK
+laser NORMAL 500 ticks, wrap and expiry OK
+laser HARDCORE 750 ticks, wrap and expiry OK
+12 SFX, priority and music mute OK
+Max audio dispatcher instructions per IRQ in this simulation: 270
+TOTAL 18871 music ticks, exact periods and audible volumes, loop and bank restoration OK
